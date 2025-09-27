@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <tittle>DATA TYPES</tittle>
+    </head>
+    <BODY>
+        <h1>JAVASCRIPT DATA TYPES</h1>
+        <script>
+            var a = 8;
+            var b = 10;
+            var d = -19;
+            var e = undefined ;
+            {
+                let a = 2;
+                
+                const b = 8;
+            }
+            document.write("a and b are equal : "(a==b));
+            document.write("<br>");
+            document.write("the value of d is : " + d);
+            document.write("<br>");
+            document.write("the value of e is : " + e);
+            document.write("<br>");
+            document.write("the value of a is : " + a);
+            document.write("<br>");
+        </script>
+    </BODY>
+    
+
+<body>
+    <p>CLICK THE BUTTON TO GET A TIME BASED GREETINGS:</p>
+    <button onclick="myfunction()">TRY IT</button>
+    <p id="hour"></p>
+    <p id="greet"></p>
+    <script>
+        function myfunction() {
+            var greetings;
+            var time = new Date().gethours();
+
+            if (time < 10) {
+                greetings = "good morning";
+            }
+            else if (time < 20) {
+                greetings = "good day";
+            }
+            else {
+                greetings = "good evening";
+            }
+            document.getElementById("hour").innerHTML = "current hour is : " + time;
+            document.getElementById("greet").innerHTML = "greetings";
+        }
+    </script>
+</body>
+
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>JAVASCRIPT WHILE LOOP</h2>
+        <p id="number"></p>
+        <script>
+            var text ="";
+            var i = 0;
+            while (i < 10) {
+                text += "<br> THE NUMBER IS " + i;
+                i++;
+            }
+            document.getElementById("number").innerHTML = text;
+        </script>
+    </body>
+</html>
